@@ -36,6 +36,11 @@ const VARIANTS: Record<string, string> = {
   "德": "徳", // 德 → 徳
   "\u{20BB7}": "吉", // 𠮷 → 吉
   "黑": "黒", // 黑 → 黒
+  "狹": "狭", // 狹 → 狭
+  "瀨": "瀬", // 瀨 → 瀬
+  "冨": "富", // 冨 → 富
+  "邉": "辺", // 邉 → 辺
+  "邊": "辺", // 邊 → 辺
 };
 const VARIANT_RE = new RegExp(`[${Object.keys(VARIANTS).join("")}]`, "gu");
 

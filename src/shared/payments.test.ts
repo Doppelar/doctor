@@ -19,6 +19,11 @@ describe("医師名の正規化", () => {
   it("異体字（髙・﨑など）は同じ人として扱う", () => {
     expect(normalizeDoctorName("髙松 泰 先生")).toBe(normalizeDoctorName("高松泰"));
     expect(normalizeDoctorName("宮﨑香奈")).toBe("宮崎香奈");
+    expect(normalizeDoctorName("若狹健太郎")).toBe("若狭健太郎");
+    expect(normalizeDoctorName("瀨尾幸子")).toBe("瀬尾幸子");
+    expect(normalizeDoctorName("冨士井孝彦")).toBe("富士井孝彦");
+    expect(normalizeDoctorName("渡邉純一")).toBe(normalizeDoctorName("渡邊純一"));
+    expect(normalizeDoctorName("渡邊光正")).toBe("渡辺光正");
   });
 
   it("日本人の名前らしいものだけを残す", () => {
